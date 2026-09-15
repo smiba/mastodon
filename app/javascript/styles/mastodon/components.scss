@@ -3143,6 +3143,7 @@ a.account__display-name {
 
   @media screen and (min-width: $no-gap-breakpoint) {
     border-top: 10px solid var(--color-bg-primary);
+    background: var(--color-bg-secondary);
   }
 }
 
@@ -3168,6 +3169,7 @@ a.account__display-name {
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
+  background: var(--color-bg-secondary);
 
   > .scrollable {
     border: 1px solid var(--color-border-primary);
